@@ -10,6 +10,7 @@ A collection of beginner-friendly templates commonly used by Business Analysts, 
 - Process Flow
 - UAT Test Cases
 - Risk Register
+- Requirements Traceability Matrix (RTM)
 
 ## Skills Demonstrated
 
@@ -29,7 +30,6 @@ This repository provides reusable documentation templates for learning, practice
 ## Future Improvements
 
 - Functional Requirements Document
-- Requirements Traceability Matrix (RTM)
 - SWOT Analysis Template
 - Gap Analysis Template
 - Change Request Form
